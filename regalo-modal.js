@@ -2,6 +2,9 @@
 (function () {
     const REGALO = {
         titulares: [{
+            nombre: 'Winder Reyes',
+            datos: [['Banco', 'TD Bank'], ['Tipo de cuenta', 'Corriente'], ['No. de cuenta', '4376898355', 1]]
+        }, {
             nombre: 'Yineiri Ortega',
             datos: [['Banco', 'Banco Popular'], ['Tipo de cuenta', 'Corriente'], ['No. de cuenta', '851639351', 1], ['Cédula', '402-3007855-8', 1]]
         }]
